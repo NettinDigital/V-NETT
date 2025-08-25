@@ -1,0 +1,18 @@
+[
+  {
+    "id": "cargo_vip",
+    "name": "Cargo VIP",
+    "type": "ROLE",
+    "roleId": "COLOQUE_O_ID_DO_CARGO_AQUI",
+    "price": 9.9,
+    "description": "Acesso a canais exclusivos e benefícios."
+  },
+  {
+    "id": "pack_presets_sfx",
+    "name": "Pack de Presets SFX",
+    "type": "DIGITAL",
+    "deliveryText": "Link para download: COLOQUE_SEU_LINK_PRIVADO_AQUI",
+    "price": 14.9,
+    "description": "Pacote de efeitos sonoros e presets."
+  }
+]
